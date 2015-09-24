@@ -1,4 +1,4 @@
-This Page will guide you through different options for consuming a REST service using Camel
+This Page will guide through different options for consuming a REST service using Camel
 
 ### Options :
 
