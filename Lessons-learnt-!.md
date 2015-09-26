@@ -11,7 +11,7 @@
                 .to("http://localhost:8080/rest-server/cxf/rest/user/save");
 
 
-In above example route once we access the message body, the body gets empty. This happens with types that are streaming based, such as java.util.InputStream or Http Response. so once we read the message body in your log (Line No. 3) message body gets empty.
+In above example route once we access the message body, the body gets empty. This happens with types that are streaming based, such as java.util.InputStream or Http Response. so once we read the message body in the log (Line No. 3) message body gets empty.
     To avoid this we can enable [Stream Caching](http://camel.apache.org/stream-caching.html).
 
 
