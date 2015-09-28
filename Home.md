@@ -4,6 +4,6 @@ This Repository contains the POCs on various camel components and integration wi
 
 ### Child Pages :
 
-1. [Camel Issue log](https://github.com/biplab-majesco/Camel-POCs/wiki/Camel-Issue-log)
+1. [Lessons learnt](https://github.com/biplab-majesco/Camel-POCs/wiki/Lessons-learnt-!)
 2. [Camel REST Service Invocation](https://github.com/biplab-majesco/Camel-POCs/wiki/Camel-REST-Service-Invocation)
 3. [Git with proxy](https://github.com/biplab-majesco/Camel-POCs/wiki/Git-with-proxy)
