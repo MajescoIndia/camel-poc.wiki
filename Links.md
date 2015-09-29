@@ -10,3 +10,30 @@ https://spring.io/understanding/HATEOAS
 
 http://www.infoq.com/presentations/rest-introduction
 http://www.infoq.com/articles/seven-uservices-antipatterns
+
+
+authorize.net
+-------------
+
+Samples: 
+
+
+
+        http://developer.authorize.net/hello_world/
+        https://github.com/AuthorizeNet/sample-code-java
+
+Reference:
+
+
+
+        http://developer.authorize.net/api/reference/
+
+Testing Guide:
+
+
+
+        http://developer.authorize.net/hello_world/testing_guide/
+
+
+
+
