@@ -27,6 +27,7 @@ Reference:
 
 
         http://developer.authorize.net/api/reference/
+        http://www.authorize.net/resources/documentlibrary/
 
 Testing Guide:
 
