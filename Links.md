@@ -11,6 +11,8 @@ https://spring.io/understanding/HATEOAS
 http://www.infoq.com/presentations/rest-introduction
 http://www.infoq.com/articles/seven-uservices-antipatterns
 
+https://github.com/mjabali/CXF-Sample/blob/master/src/main/resources/META-INF/stockquote.wsdl
+
 
 authorize.net
 -------------
