@@ -18,3 +18,19 @@ In above example route once we access the message body, the body gets empty. Thi
 
        from("timer:callRestService?delay=10000")
                .streamCaching() ...       
+
+
+
+
+
+## How to Start Camel Context Programmatically (without Spring xml) ?
+
+
+
+     @Bean
+     public CamelContext camel() throws Exception{   
+        CamelContext camelContext = new DefaultCamelContext();    
+        camelContext.addRoutes(new net.krg.kneip.routing.Routes());
+        camelContext.start();
+        return camelContext;      
+     }
