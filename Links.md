@@ -40,3 +40,10 @@ Testing Guide:
 
 
 
+JMS / MQ :
+
+
+
+        https://dzone.com/articles/exploring-message-brokers
+        http://stackoverflow.com/questions/731233/activemq-or-rabbitmq-or-zeromq-or
+        http://stackoverflow.com/questions/15150133/jms-and-amqp-rabbitmq
