@@ -13,6 +13,10 @@ http://www.infoq.com/articles/seven-uservices-antipatterns
 
 https://github.com/mjabali/CXF-Sample/blob/master/src/main/resources/META-INF/stockquote.wsdl
 
+HTTP 2.0
+--------
+https://httpwg.github.io/specs/rfc7230.html
+
 
 authorize.net
 -------------
