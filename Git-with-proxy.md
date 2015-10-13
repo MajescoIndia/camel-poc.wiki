@@ -2,21 +2,14 @@ This document walk you through setting up git and cloning the repository through
 
 ## For Setting up proxy to connect to a repository:
 
-### For Windows:
 
 
 
 
-    C:\> set HTTP_PROXY=http://proxy.mycompany:80
-    C:\> git config --global http.proxy %HTTP_PROXY%
-
-### For Linux:
-
-
-
-
-    $ HTTP_PROXY=http://proxy.mycompany:80
-    $ git config --global http.proxy $HTTP_PROXY
+      git config --global http.proxy host:port
+      
+      git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
+      git config --global https.proxy https://proxyuser:proxypwd@proxy.server.com:8080
 
 Still it will show some error like : `SSL certificate problem: unable to get local issuer certificate`
 
