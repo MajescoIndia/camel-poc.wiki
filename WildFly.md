@@ -20,7 +20,7 @@ This supposed to run WildFly and deploy the  war file on `mvn wildfly:run` comma
 
 **The Good news :** 
 
-we can use `mvn wildfly:redeploy` to deploy currently built war file to an already running WildFly instance with some modification in configuration. (at least the hideous task of doing mvn clean install and copying war file can be eliminated :smiley:)
+we can use `mvn wildfly:redeploy` to deploy currently built war file to an already running WildFly instance with some modification in configuration. (at least the hideous task of doing `mvn clean install` and copying war file can be eliminated :smiley:)
 
 
 
