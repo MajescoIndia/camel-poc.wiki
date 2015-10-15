@@ -25,5 +25,5 @@ add below dependency:
             </exclusions>
         </dependency>
 
- `geronimo-servlet_3.0_spec` dependency causes issue due to transitive dependency and version conflict of servlet api . hance excluded.
+ `geronimo-servlet_3.0_spec` dependency causes issue due to transitive dependency and version conflict of servlet api . hence its excluded.
  
