@@ -7,26 +7,26 @@ createCustomerProfileRequest
 
 
         <createCustomerProfileRequest xmlns="AnetApi/xml/v1/schema/AnetApiSchema.xsd">
-   <merchantAuthentication>
-      <name>7d7CsyS2yN</name>
-      <transactionKey>47CCg4tB57z7vVF7</transactionKey>
-   </merchantAuthentication>
-   <profile>
-      <merchantCustomerId>whatever</merchantCustomerId>
-      <description>Profile description here</description>
-      <email>prasad_biplab@yahoo.com</email>
-      <paymentProfiles>
-         <customerType>individual</customerType>
-         <payment>
-            <creditCard>
-               <cardNumber>4007000000027</cardNumber>
-               <expirationDate>2018-05</expirationDate>
-            </creditCard>
-         </payment>
-      </paymentProfiles>
-   </profile>
-   <validationMode>testMode</validationMode>
-</createCustomerProfileRequest>
+        <merchantAuthentication>
+        <name>7d7CsyS2yN</name>
+        <transactionKey>47CCg4tB57z7vVF7</transactionKey>
+        </merchantAuthentication>
+        <profile>
+        <merchantCustomerId>whatever</merchantCustomerId>
+        <description>Description</description>
+        <email>prasad_biplab@yahoo.com</email>
+        <paymentProfiles>
+            <customerType>individual</customerType>
+            <payment>
+               <creditCard>
+                  <cardNumber>4007000000027</cardNumber>
+                  <expirationDate>2018-05</expirationDate>
+               </creditCard>
+            </payment>
+        </paymentProfiles>
+        </profile>
+        <validationMode>testMode</validationMode>
+        </createCustomerProfileRequest>
 
 
 Success Response:
