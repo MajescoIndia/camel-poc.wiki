@@ -13,6 +13,10 @@ http://www.infoq.com/articles/seven-uservices-antipatterns
 
 https://github.com/mjabali/CXF-Sample/blob/master/src/main/resources/META-INF/stockquote.wsdl
 
+Redis
+-------
+http://stackoverflow.com/questions/9584504/how-to-use-java-object-as-a-value-in-redis
+
 white papers
 ------------
 http://research.google.com/pubs/papers.html
