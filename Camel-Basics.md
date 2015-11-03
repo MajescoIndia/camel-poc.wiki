@@ -1,5 +1,5 @@
 ![Camel Logo](https://github.com/MajescoIndia/Camel-POCs/blob/master/img/Apache-camel-logo.png)
-# Camel
+###Introduction
 
 Camel is an Opensource([Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)) integration framework, routing and mediation engine written in Java. It provides a complete implementation of all known [enterprise integration patterns](http://www.enterpriseintegrationpatterns.com/).
 
@@ -14,3 +14,15 @@ The core of Camel is a routing engine. It offers higher-level abstractions that 
 
 Camel is **NOT** an ESB as it does not have a container or a Service bus. but it can be used as an ESB with Apache ServiceMix of FuseESB.
 
+### Benefits of Using Camel :
+
+1. More than 150 connectors / components to connect with various systems.
+2. Complete EIP implementations.
+3. multiple protocol support - HTTP, FTP, TCP, UDP ...
+4. Automatic type conversion ( Marshaling and Unmarshaling)
+
+
+### Camel with Spring (the way we use) :
+
+We use camel Proxy to initiate a camel route from Spring Service layer.
+![Camel Proxy](https://github.com/MajescoIndia/Camel-POCs/blob/master/img/ProxyDiagram.PNG)
