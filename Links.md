@@ -72,4 +72,4 @@ Swagger
        http://stackoverflow.com/questions/26720090/a-simple-way-to-implement-swagger-in-a-spring-mvc-application
        http://springfox.github.io/springfox/docs/snapshot/
        http://fizzylogic.nl/2015/07/29/quickly-generate-api-docs-for-your-spring-boot-application-using-springfox/
-
+       http://stackoverflow.com/questions/28033075/why-there-are-no-themes-for-swagger-ui
