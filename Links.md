@@ -73,3 +73,11 @@ Swagger
        http://springfox.github.io/springfox/docs/snapshot/
        http://fizzylogic.nl/2015/07/29/quickly-generate-api-docs-for-your-spring-boot-application-using-springfox/
        http://stackoverflow.com/questions/28033075/why-there-are-no-themes-for-swagger-ui
+
+Java Best Practice
+------------------
+
+
+
+
+       http://javarevisited.blogspot.in/2011/09/code-review-checklist-best-practice.html
