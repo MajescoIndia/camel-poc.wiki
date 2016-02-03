@@ -34,7 +34,7 @@ Make sure to follow below guide  lines before you commit your codes.
 
         static imorts
 you can tweak your IDE to do that for you automatically. More info here : Eclipse - http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fpreferences%2Fjava%2Fcodestyle%2Fref-preferences-organize-imports.htm
-* We can use apache-commons libraries for null checking / empty checking. For example :
+* We can use apache-commons libraries for null checking / empty checking and other utilities aswell. For example :
 
 
 
