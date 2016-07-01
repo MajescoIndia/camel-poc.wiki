@@ -14,6 +14,8 @@ This document walk you through setting up git and cloning the repository through
 Still it will show some error like : `SSL certificate problem: unable to get local issuer certificate`
 
 to suppress the error you need to set GIT_SSL_NO_VERIFY=true
+
+or use flag {{ git config --global http.sslVerify false}}
 eg. 
 
 
