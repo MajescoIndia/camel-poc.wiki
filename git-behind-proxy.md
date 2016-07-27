@@ -31,6 +31,12 @@ eg:
         cd Camel-POCs
         git config http.sslVerify "false"
 
+Undo proxy setting :
+
+
+
+     git config --global --unset https.proxy
+     git config --global --unset http.proxy
 
 
 ## Pull from remote Ignoring Local Changes :
