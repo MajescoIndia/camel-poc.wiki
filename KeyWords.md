@@ -11,3 +11,6 @@
 
 # Algorithm
 ### RSA
+
+# Architecture
+### BFF - beckend for frontend
