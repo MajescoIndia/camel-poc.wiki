@@ -13,4 +13,4 @@
 ### RSA
 
 # Architecture
-### BFF - beckend for frontend
+### BFF - backend for frontend
